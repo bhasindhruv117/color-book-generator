@@ -1,0 +1,4493 @@
+{
+  "puzzle_info": {
+    "total_regions": 557,
+    "colors_used": 6,
+    "min_region_size": 25,
+    "segmentation_method": "SLIC superpixels",
+    "coloring_algorithm": "Greedy graph coloring"
+  },
+  "color_palette": {
+    "1": {
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "hex": "#ff0000"
+    },
+    "3": {
+      "rgb": [
+        0,
+        0,
+        255
+      ],
+      "hex": "#0000ff"
+    },
+    "5": {
+      "rgb": [
+        255,
+        165,
+        0
+      ],
+      "hex": "#ffa500"
+    }
+  },
+  "region_mappings": {
+    "214": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "513": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "341": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "451": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "455": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "493": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "52": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "66": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "241": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "244": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "272": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "353": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "429": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "485": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "487": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "37": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "91": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "114": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "136": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "215": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "384": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "413": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "418": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "449": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "24": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "45": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "86": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "127": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "156": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "173": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "177": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "179": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "208": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "210": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "219": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "223": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "227": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "234": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "247": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "299": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "302": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "321": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "333": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "347": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "356": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "370": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "399": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "407": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "420": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "445": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "458": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "461": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "475": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "482": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "486": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "517": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "525": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "528": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "531": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "42": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "44": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "47": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "55": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "58": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "62": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "74": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "81": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "93": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "103": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "106": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "118": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "122": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "130": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "141": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "147": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "150": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "154": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "159": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "162": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "164": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "172": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "187": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "200": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "201": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "220": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "226": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "246": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "250": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "253": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "258": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "263": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "264": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "266": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "267": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "271": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "274": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "280": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "281": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "294": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "300": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "307": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "308": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "313": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "322": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "334": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "344": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "346": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "349": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "363": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "365": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "366": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "371": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "373": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "376": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "383": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "389": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "396": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "397": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "405": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "408": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "424": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "426": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "430": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "443": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "450": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "453": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "462": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "463": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "468": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "480": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "491": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "508": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "523": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "541": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "545": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "546": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "5": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "23": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "27": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "29": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "31": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "32": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "33": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "34": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "38": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "43": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "50": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "54": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "56": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "59": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "63": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "64": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "65": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "67": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "69": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "70": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "71": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "77": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "79": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "83": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "85": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "90": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "92": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "95": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "96": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "97": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "98": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "99": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "100": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "105": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "108": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "109": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "110": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "116": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "117": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "120": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "121": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "124": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "128": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "129": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "131": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "133": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "135": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "137": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "144": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "145": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "146": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "151": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "153": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "155": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "158": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "161": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "167": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "169": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "171": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "175": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "176": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "180": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "181": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "183": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "184": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "189": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "190": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "191": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "193": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "195": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "198": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "199": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "202": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "204": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "205": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "213": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "225": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "228": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "230": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "248": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "251": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "256": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "259": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "260": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "262": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "275": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "276": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "278": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "282": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "286": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "287": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "288": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "289": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "290": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "291": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "301": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "303": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "306": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "309": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "311": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "314": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "317": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "318": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "324": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "325": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "327": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "328": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "330": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "335": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "343": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "352": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "355": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "361": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "368": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "372": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "374": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "379": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "386": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "387": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "390": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "392": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "393": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "394": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "403": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "404": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "411": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "416": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "417": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "421": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "425": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "431": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "432": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "435": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "444": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "447": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "459": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "470": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "472": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "474": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "476": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "494": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "495": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "501": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "503": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "504": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "509": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "511": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "521": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "532": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "536": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "9": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "11": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "16": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "20": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "25": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "26": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "30": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "39": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "46": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "48": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "49": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "51": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "53": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "61": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "72": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "73": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "75": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "76": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "78": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "80": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "84": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "94": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "104": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "112": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "115": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "123": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "126": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "134": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "138": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "140": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "143": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "149": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "152": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "157": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "160": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "165": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "168": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "170": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "174": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "178": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "182": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "186": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "188": {
+      "color_number": 6,
+      "rgb_color": [
+        128,
+        0,
+        128
+      ]
+    },
+    "194": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "196": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "197": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "203": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "207": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "209": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "216": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "217": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "218": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "222": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "229": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "231": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "232": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "236": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "238": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "239": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "242": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "249": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "252": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "257": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "265": {
+      "color_number": 6,
+      "rgb_color": [
+        128,
+        0,
+        128
+      ]
+    },
+    "268": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "269": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "277": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "279": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "292": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "295": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "297": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "298": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "305": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "310": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "312": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "315": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "316": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "319": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "320": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "326": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "329": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "332": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "336": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "337": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "338": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "339": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "340": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "348": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "350": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "354": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "359": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "364": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "375": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "380": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "381": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "382": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "385": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "388": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "391": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "395": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "400": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "402": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "412": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "414": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "415": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "419": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "423": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "433": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "437": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "439": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "441": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "442": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "446": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "448": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "456": {
+      "color_number": 6,
+      "rgb_color": [
+        128,
+        0,
+        128
+      ]
+    },
+    "457": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "469": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "481": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "484": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "496": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "497": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "500": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "505": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "507": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "510": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "512": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "516": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "520": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "522": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "524": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "527": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "530": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "534": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "543": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "549": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "551": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "2": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "3": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "7": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "8": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "13": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "14": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "15": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "17": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "28": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "35": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "36": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "40": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "41": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "57": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "60": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "82": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "87": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "101": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "102": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "107": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "111": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "113": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "119": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "125": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "139": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "142": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "163": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "166": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "185": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "192": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "211": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "240": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "243": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "254": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "255": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "283": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "284": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "285": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "293": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "304": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "323": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "331": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "342": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "351": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "357": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "358": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "362": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "367": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "369": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "377": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "378": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "398": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "401": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "409": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "410": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "434": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "436": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "438": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "440": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "460": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "464": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "467": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "471": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "473": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "477": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "478": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "479": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "483": {
+      "color_number": 5,
+      "rgb_color": [
+        255,
+        165,
+        0
+      ]
+    },
+    "488": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "489": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "499": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "502": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "506": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "514": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "515": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "518": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "519": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "526": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "535": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "537": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "538": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "540": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "544": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "547": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "548": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "550": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "554": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "557": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "1": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "4": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "6": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "10": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "12": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "18": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "19": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "21": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "22": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "88": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "89": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "132": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "148": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "206": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "212": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "221": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "224": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "233": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "235": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "245": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "261": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "270": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "273": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "296": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "345": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "360": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "406": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "422": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "427": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "454": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "490": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "492": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "498": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "529": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "539": {
+      "color_number": 4,
+      "rgb_color": [
+        255,
+        255,
+        0
+      ]
+    },
+    "542": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "552": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "555": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "237": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "466": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "533": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "553": {
+      "color_number": 3,
+      "rgb_color": [
+        0,
+        0,
+        255
+      ]
+    },
+    "556": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "68": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    },
+    "428": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "452": {
+      "color_number": 1,
+      "rgb_color": [
+        255,
+        0,
+        0
+      ]
+    },
+    "465": {
+      "color_number": 2,
+      "rgb_color": [
+        0,
+        255,
+        0
+      ]
+    }
+  }
+}
